@@ -8,6 +8,6 @@ Le contenu de ce wiki est créé par les participants du Gymclub. Il est distrib
 ----
 
 Voir aussi :
-* [[ObjectifsDuGymclub]]
-* [[CommentCaMarche]]
-* [[ProchaineSession]]
+* [[Objectifs Du Gymclub]]
+* [[Comment Ca Marche]]
+* [[Prochaine Session]]
