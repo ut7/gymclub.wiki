@@ -9,5 +9,5 @@ Le contenu de ce wiki est créé par les participants du Gymclub. Il est distrib
 
 Voir aussi :
 * [[Objectifs Du Gymclub]]
-* [[Comment Ça Marche]]
+* [[Comment Ca Marche]]
 * [[Prochaine Session]]
