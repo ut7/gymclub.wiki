@@ -12,4 +12,4 @@ Chaque session du Gymclub est indépendante. Ceux qui prévoient de venir s'insc
 
 * Chaque participant prépare la résolution d'un exercice de son choix, exercice qu'il aura inventé ou sélectionné dans le [[Kata Logue]].
 * Il est possible de demander de l'aide sur la [[Liste De Diffusion]] quand il est bloqué dans la résolution d'un exercice. Cette [[Liste De Diffusion]] peut également servir à faire des annonces diverses, en rapport avec le Gymclub.
-* Chacun peut [[Mettre À Jour Le Wiki]].
+* Chacun peut [[Mettre A Jour Le Wiki]].
