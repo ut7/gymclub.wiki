@@ -35,7 +35,8 @@ Possibles [[Tests De Recette]] :
 
 ----
 
-Voir aussi : http://codekata.pragprog.com/2007/01/kata_two_karate.html
+Voir aussi : [Dave Thomas, Karate Chop](http://codekata.pragprog.com/2007/01/kata_two_karate.html)
 
 ----
-[[Categorie Kata]]
+
+Cette page fait partie du [[Kata Logue]].
