@@ -1,4 +1,4 @@
-_(Attention : date du prochain rendez-vous encore indéterminée)_  
+**Date** : [[12 Decembre 2012]]
 **Lieu** : [[Chez Ut7]]
 
 **Ordre du jour** :
