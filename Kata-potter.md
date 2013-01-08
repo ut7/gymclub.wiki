@@ -1,0 +1,1 @@
+Cf. http://wiki.agile-france.org/cgi-bin/wiki.pl?KataPotter
