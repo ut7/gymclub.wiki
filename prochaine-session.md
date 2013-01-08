@@ -5,6 +5,5 @@
 * Présentations - attentes - questions
 * Travail en binôme sur exercice [[Recherche Dichotomique]] ou [[Kata Potter]] en [[Node Js]]
 * Démonstration : implémentation d'un algo de [[Recherche Dichotomique]] en [[Node Js]]
-* Le groupe reproduit l'exercice au [[Format Randori]]
 * Suggestions d'exercices pour la session suivante - débrief - clôture
 
