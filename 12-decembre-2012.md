@@ -8,5 +8,6 @@ Quelques (re)découvertes :
     * set list
 * git push --force
 * pour tracking des branches git, dans .gitconfig :
-    * [push]
-    *   default=tracking
+
+        [push]  
+            default=tracking  
