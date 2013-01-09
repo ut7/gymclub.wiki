@@ -7,3 +7,8 @@
 * Démonstration : implémentation d'un algo de [[Recherche Dichotomique]] en [[Node Js]]
 * Suggestions d'exercices pour la session suivante - débrief - clôture
 
+----
+
+** Sessions précédentes :**
+* [[12 Decembre 2012]]
+
