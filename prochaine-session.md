@@ -9,6 +9,6 @@
 
 ----
 
-** Sessions précédentes :**
+**Sessions précédentes :**
 * [[12 Decembre 2012]]
 
