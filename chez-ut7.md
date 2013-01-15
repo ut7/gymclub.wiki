@@ -1,9 +1,6 @@
-Les locaux de [/ut7](http://ut7.fr) sont au  
+Les locaux de [/ut7](http://ut7.fr) sont au deuxième étage de [[La Cantine]]
+(porte à droite, après le couloir à gauche).  
 
-> 10, rue d'Uzès  
-> 75002 Paris  
-> (4e étage, porte de droite, au fond du couloir à gauche)  
-
-* **Téléphone :** 01 42 33 55 49
-* **Mail :** training _"chez"_ ut7 _"point"_ fr
+**Téléphone :** 01 40 13 64 46  
+**Mail :** training _"chez"_ ut7 _"point"_ fr
 
