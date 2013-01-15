@@ -1,4 +1,3 @@
-
 # Participants
 [[Anicet Rohee]]  
 [[Clement Hussenot]]  
@@ -17,6 +16,8 @@ Travail exploratoire sur le [[Kata Potter]], en deux groupes. Un groupe a travai
 Débrief du travail exploratoire  
 Poursuite de l'exercice en [[Format Randori]]  
 Débrief du randori  
+
+Au final, on a obtenu ce code [fd9612](https://github.com/ut7/gymclub/commit/fd96128a55c0925c11b8203b87ecf41490a624ec).
 
 ---
 Session précédente le [[12 Decembre 2012]] – Session suivante le [[16 janvier 2013]].  
