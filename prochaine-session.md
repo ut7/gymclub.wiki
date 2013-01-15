@@ -1,4 +1,4 @@
-**Date** : [[9 Janvier 2012]]
+**Date** : [[16 Janvier 2013]]
 **Lieu** : [[Chez Ut7]]
 
 **Ordre du jour** :
@@ -10,5 +10,5 @@
 ----
 
 **Sessions précédentes :**
+* [[9 Janvier 2013]]
 * [[12 Decembre 2012]]
-
