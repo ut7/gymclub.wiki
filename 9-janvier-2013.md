@@ -1,10 +1,10 @@
 # Participants
-[[Anicet Rohee]]  
-[[Clement Hussenot]]  
-[[Dominique Rose-Rosette]]  
-[[Emmanuel Gaillot]]  
-[Gilles Robit](http://github.com/zyll)
-[[Laurent Arnoud]]  
+* [[Anicet Rohee]]  
+* [[Clement Hussenot]]  
+* [[Dominique Rose-Rosette]]  
+* [[Emmanuel Gaillot]]  
+* [Gilles Robit](http://github.com/zyll)
+* [[Laurent Arnoud]]  
 
 # La contrainte du jour
 Internet est inaccessible ! Quelles stratégies utilisons-nous pour pouvoir
