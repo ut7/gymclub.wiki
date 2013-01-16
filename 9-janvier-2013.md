@@ -3,7 +3,7 @@
 [[Clement Hussenot]]  
 [[Dominique Rose-Rosette]]  
 [[Emmanuel Gaillot]]  
-[[Gilles Robit]]  
+[Gilles Robit](http://github.com/zyll)
 [[Laurent Arnoud]]  
 
 # La contrainte du jour
