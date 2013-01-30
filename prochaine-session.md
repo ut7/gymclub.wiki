@@ -7,7 +7,7 @@
 [[Emmanuel Gaillot]]    
 [Gilles Robit](http://github.com/zyll)  
 [[Laurent Arnoud]]  
-[[Paul-Xavier Cecaldi]]  
+[[Paul-Xavier Ceccaldi]]  
 [[Pierre Guilleminot]]  
 
 # Possible ordre du jour  
