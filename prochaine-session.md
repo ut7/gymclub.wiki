@@ -2,13 +2,9 @@
 **Lieu** : [[Chez Ut7]]
 
 # Participants
-[[Damien Ragoucy]]  
+[[Clement Hussenot]]  
 [[Dominique Rose-Rosette]]      
 [[Emmanuel Gaillot]]    
-[Gilles Robit](http://github.com/zyll)  
-[[Laurent Arnoud]]  
-[[Paul-Xavier Ceccaldi]]  
-[[Pierre Guilleminot]]  
 
 # Possible ordre du jour  
 Présentations / attentes / dernières découvertes / nouvelles questions  
