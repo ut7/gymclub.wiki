@@ -2,13 +2,13 @@
 **Lieu** : [[Chez Ut7]]
 
 # Participants
-* [[Paul Xavier Cecaldi]]  
-* [[Damiens]]
-* [[Pierre]]
-* [[Dominique Rose-Rosette]]  
-* [[Emmanuel Gaillot]]  
-* [Gilles Robit](http://github.com/zyll)
-* [[Laurent Arnoud]]  
+[[Damien Ragoucy]]  
+[[Dominique Rose-Rosette]]      
+[[Emmanuel Gaillot]]    
+[Gilles Robit](http://github.com/zyll)  
+[[Laurent Arnoud]]  
+[[Paul-Xavier Cecaldi]]  
+[[Pierre Guilleminot]]  
 
 # Possible ordre du jour  
 Présentations / attentes / dernières découvertes / nouvelles questions  

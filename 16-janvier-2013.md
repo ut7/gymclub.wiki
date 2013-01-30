@@ -3,6 +3,7 @@
 [[Dominique Rose-Rosette]]  
 [[Emmanuel Gaillot]]  
 [[Gilles Robbit]]  
+[[Jonathan Perret]]  
 [[Laurent Arnoud]]  
 [[Paul-Xavier Ceccaldi]]  
 [[Pierre Guilleminot]]
