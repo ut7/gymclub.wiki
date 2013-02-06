@@ -1,1 +1,4 @@
-* [[Recherche Dichotomique]]
+[[Recherche Dichotomique]]  
+[[Kata Monnaie]]  
+[[Kata Potter]]  
+
