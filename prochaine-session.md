@@ -6,6 +6,7 @@
 [[Dominique Rose-Rosette]]  
 [[Emmanuel Gaillot]]  
 [Gilles Robit](http://github.com/zyll)  
+[[Laurent Arnoud]]  
 
 # Possible ordre du jour  
 Présentations / attentes / dernières découvertes / nouvelles questions  
