@@ -9,6 +9,7 @@ Par exemple :
 
 Ainsi, dans ce cas, les représentations possible de la somme 22 sont :  
 1 pièce d'or et 1 pièce de cuivre  
+2 pièces d'argent  
 1 pièce d'argent, 1 pièce de bronze et 3 pièces de cuivre  
 3 pièces de bronze et 1 pièce de cuivre  
 2 pièces de bronze et 8 pièces de cuivre  
