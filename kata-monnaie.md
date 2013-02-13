@@ -17,7 +17,9 @@ Ainsi, dans ce cas, les représentations possible de la somme 22 sont :
 22 pièces de cuivre  
 
 ### Variantes pour compliquer les choses (si c'est trop simple)
-Rendre paramétrable le système monétaire et…
+Insérer l'émission d'un événement dans le processus de calcul, pour représenter graphiquement le cheminement.
+
+Ou bien : rendre paramétrable le système monétaire et…
 * Retourner une erreur quand la somme n'est pas décomposable dans ce système monétaire
 * Retourner la combinaison qui utilise le moins de pièces
 * Maintenir un état de la "caisse" et ne proposer que les combinaisons possibles, c'est-à-dire celles qu'on peut effectivement former avec l'argent en caisse.
