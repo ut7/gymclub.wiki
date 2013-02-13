@@ -2,9 +2,17 @@
 **Lieu** : [[Chez Ut7]]
 
 # Participants
+[[Clement Hussenot]]  
+[[Damien Ragoucy]]  
+[[Dominique Rose-Rosette]]  
 [[Emmanuel Gaillot]]  
+[Gilles Robit](http://github.com/zyll)  
+[[Laurent Arnoud]]  
+[[Paul-Xavier Ceccaldi]]  
+[[Pierre Guilleminot]]
+[[Victor Goya]]  
 
-# Possible ordre du jour  
+# Possible ordre du jour
 Présentations / attentes / dernières découvertes / nouvelles questions  
 Présentation du [[Kata Monnaie]], dans un langage laissé au choix du démonstrateur  
 Exercice - compléter le code présenté en ajoutant une fonctionnalité  
