@@ -2,7 +2,7 @@
 [[Emmanuel Gaillot]]  
 [Gilles Robit](http://github.com/zyll)  
 [[Laurent Arnoud]]  
-[[Vincent Goya]]  
+[[Victor Goya]]  
 
 
 # Ce qu'on a fait
@@ -27,3 +27,4 @@ Révision [[Coffee Script]] :
 ----
 Session précédente le [[30 janvier 2013]] - Session suivante le [[13 fevrier 2013]].  
 Voir aussi : [[Prochaine Session]]
+
