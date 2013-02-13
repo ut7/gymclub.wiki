@@ -1,4 +1,4 @@
-**Date** : [[13 fevrier 2013]]
+**Date** : [[13 fevrier 2013]]  
 **Lieu** : [[Chez Ut7]]
 
 # Participants
