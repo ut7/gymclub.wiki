@@ -14,6 +14,8 @@ Présentation du [[Kata Monnaie]], dans un langage laissé au choix du démonstr
 Exercice - compléter le code présenté en ajoutant une fonctionnalité  
 Suggestions d'exercices pour la session suivante / débrief / clôture
 
+# Possiblement pour la prochaine fois 
+Implémenter le jeu de la vie (Google "Conway's Game Of Life")
 ----
 
 **Sessions précédentes :**  
