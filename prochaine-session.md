@@ -14,7 +14,7 @@
 # Possible ordre du jour
 
 Présentations / attentes / dernières découvertes / nouvelles questions  
-Implémenter le jeu de la vie (Google "Conway's Game Of Life")
+Implémenter le [[Jeu De La Vie]]  
 Suggestions d'exercices pour la session suivante / débrief / clôture
 
 ----
