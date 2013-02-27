@@ -1,25 +1,23 @@
-**Date** : [[20 fevrier 2013]]  
+**Date** : [[27 fevrier 2013]]  
 **Lieu** : [[Chez Ut7]]
 
 # Participants
 
-[[Damien Ragoucy]]  
 [[Dominique Rose-Rosette]]  
 [[Emmanuel Gaillot]]  
-[[Laurent Arnoud]]  
-[[Paul-Xavier Ceccaldi]]  
-[[Pierre Guilleminot]]  
-[[Victor Goya]]  
+[Gilles Robit](http://github.com/zyll)  
+[[Julien Boyer]]  
 
 # Possible ordre du jour
 
 Présentations / attentes / dernières découvertes / nouvelles questions  
-Implémenter le [[Jeu De La Vie]]  
+Implémenter une vue graphique du [[Jeu De La Vie]]  
 Suggestions d'exercices pour la session suivante / débrief / clôture
 
 ----
 
 **Sessions précédentes :**  
+[[20 fevrier 2013]]  
 [[13 fevrier 2013]]  
 [[6 fevrier 2013]]  
 [[30 janvier 2013]]  

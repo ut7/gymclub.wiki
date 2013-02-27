@@ -1,6 +1,3 @@
-**Date** : [[13 fevrier 2013]]  
-**Lieu** : [[Chez Ut7]]
-
 # Participants
 
 [[Damien Ragoucy]]  
@@ -27,9 +24,5 @@ dans un module séparé, mettre en place une sentinelle, installer une récursio
 
 ----
 
-**Sessions précédentes :**  
-[[6 fevrier 2013]]  
-[[30 janvier 2013]]  
-[[16 Janvier 2013]]  
-[[9 Janvier 2013]]  
-[[12 Decembre 2012]]
+Session précédente le [[6 fevrier 2013]] - Session suivante le [[20 fevrier 2013]].  
+Voir aussi : [[Prochaine Session]]
