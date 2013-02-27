@@ -3,10 +3,12 @@
 
 # Participants
 
+[[Clement Hussenot]]
 [[Dominique Rose-Rosette]]  
 [[Emmanuel Gaillot]]  
 [Gilles Robit](http://github.com/zyll)  
 [[Julien Boyer]]  
+[[Laurent Arnoud]]  
 
 # Possible ordre du jour
 
