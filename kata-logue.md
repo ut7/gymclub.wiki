@@ -1,5 +1,5 @@
+[[Fourmi De Langton]]  
 [[Jeu De La Vie]]  
-[[Recherche Dichotomique]]  
 [[Kata Monnaie]]  
 [[Kata Potter]]  
-
+[[Recherche Dichotomique]]  
