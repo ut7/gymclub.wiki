@@ -3,7 +3,7 @@
 
 # Participants
 
-[[Clement Hussenot]]
+[[Clement Hussenot]]  
 [[Dominique Rose-Rosette]]  
 [[Emmanuel Gaillot]]  
 [[Laurent Arnoud]]  
