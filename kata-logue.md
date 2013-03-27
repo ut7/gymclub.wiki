@@ -1,4 +1,6 @@
+[[Dessiner Des Fractals]]  
 [[Fourmi De Langton]]  
+[[Interpreter Du Brainfuck]]  
 [[Jeu De La Vie]]  
 [[Kata Monnaie]]  
 [[Kata Potter]]  
