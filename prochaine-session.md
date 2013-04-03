@@ -5,7 +5,7 @@
 
 [[Dominique Rose-Rosette]]  
 [[Emmanuel Gaillot]]  
-[[Etienne Spillemaeker]]
+[[Etienne Spillemaeker]]  
 [Gilles Robit](http://github.com/zyll)  
 [[Laurent Arnoud]]  
 [[Luc-Pascal Ceccaldi]]  
