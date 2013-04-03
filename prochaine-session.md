@@ -5,8 +5,10 @@
 
 [[Dominique Rose-Rosette]]  
 [[Emmanuel Gaillot]]  
+[[Etienne Spillemaeker]]
 [Gilles Robit](http://github.com/zyll)  
 [[Laurent Arnoud]]  
+[[Luc-Pascal Ceccaldi]]  
 [[Victor Goya]]  
 
 # Possible ordre du jour
