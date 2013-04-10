@@ -1,26 +1,28 @@
-**Date** : [[3 avril 2013]]  
+**Date** : [[10 avril 2013]]  
 **Lieu** : [[Chez Ut7]]
 
 # Participants
 
-[[Dominique Rose-Rosette]]  
+[[Anicet Rohee]]  
+[[Clement Hussenot]]  
+[[Damien Ragoucy]]  
 [[Emmanuel Gaillot]]  
 [[Etienne Spillemaeker]]  
 [Gilles Robit](http://github.com/zyll)  
-[[Laurent Arnoud]]  
-[[Luc-Pascal Ceccaldi]]  
+[[Kevin Lacointe]]  
+[[Paul-Xavier Ceccaldi]]  
 [[Victor Goya]]  
 
 # Possible ordre du jour
 
 Présentations / attentes / dernières découvertes / nouvelles questions  
-Revisite du [[Kata Logue]]
-
+Calculer des [[Scores De Tennis]]  
 Suggestions d'exercices pour la session suivante / débrief / clôture
 
 ----
 
 **Sessions précédentes :**  
+[[3 avril 2013]]  
 [[27 mars 2013]]  
 [[20 mars 2013]]  
 [[27 fevrier 2013]]  
