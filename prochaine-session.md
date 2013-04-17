@@ -1,17 +1,16 @@
-**Date** : [[10 avril 2013]]  
+**Date** : [[17 avril 2013]]  
 **Lieu** : [[Chez Ut7]]
 
 # Participants
 
 [[Anicet Rohee]]  
 [[Clement Hussenot]]  
-[[Damien Ragoucy]]  
 [[Emmanuel Gaillot]]  
 [[Etienne Spillemaeker]]  
-[Gilles Robit](http://github.com/zyll)  
 [[Kevin Lacointe]]  
-[[Paul-Xavier Ceccaldi]]  
-[[Victor Goya]]  
+[[Luc-Pascal Ceccaldi]]  
+
+_Aujourd'hui : session pour les télétravailleurs ! Tout le monde sur tmux !_
 
 # Possible ordre du jour
 
@@ -22,6 +21,7 @@ Suggestions d'exercices pour la session suivante / débrief / clôture
 ----
 
 **Sessions précédentes :**  
+[[10 avril 2013]]  
 [[3 avril 2013]]  
 [[27 mars 2013]]  
 [[20 mars 2013]]  
