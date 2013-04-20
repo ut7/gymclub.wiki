@@ -4,10 +4,9 @@
 # Participants
 
 [[Anicet Rohee]]  
-[[Clement Hussenot]]  
 [[Emmanuel Gaillot]]  
-[[Etienne Spillemaeker]]  
 [[Kevin Lacointe]]  
+[[Laurent Arnoud]]  
 [[Luc-Pascal Ceccaldi]]  
 
 _Aujourd'hui : session pour les télétravailleurs ! Tout le monde sur tmux !_
