@@ -1,25 +1,23 @@
-**Date** : [[17 avril 2013]]  
+**Date** : [[24 avril 2013]]  
 **Lieu** : [[Chez Ut7]]
 
 # Participants
 
-[[Anicet Rohee]]  
 [[Emmanuel Gaillot]]  
-[[Kevin Lacointe]]  
-[[Laurent Arnoud]]  
-[[Luc-Pascal Ceccaldi]]  
-
-_Aujourd'hui : session pour les télétravailleurs ! Tout le monde sur tmux !_
+[[Etienne Spillemaeker]]  
+[[Julie Lorisson]]  
+[[Mathilde Maitre]]  
 
 # Possible ordre du jour
 
 Présentations / attentes / dernières découvertes / nouvelles questions  
-Calculer des [[Scores De Tennis]]  
+[[Back To The Basics]]! Variables, fonctions, listes, branchements conditionnels, boucles  
 Suggestions d'exercices pour la session suivante / débrief / clôture
 
 ----
 
 **Sessions précédentes :**  
+[[17 avril 2013]]  
 [[10 avril 2013]]  
 [[3 avril 2013]]  
 [[27 mars 2013]]  
