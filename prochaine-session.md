@@ -3,10 +3,13 @@
 
 # Participants
 
+[[Alice Mareschal]]  
 [[Emmanuel Gaillot]]  
 [[Etienne Spillemaeker]]  
 [[Julie Lorisson]]  
+[[Laure Garreau]]  
 [[Mathilde Maitre]]  
+[[Samuel Tournier]]  
 
 # Possible ordre du jour
 
