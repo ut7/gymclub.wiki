@@ -1,25 +1,26 @@
-**Date** : [[24 avril 2013]]  
+**Date** : [[15 mai avril 2013]]  
 **Lieu** : [[Chez Ut7]]
 
 # Participants
 
-[[Alice Mareschal]]  
+[[Clement Hussenot]]  
+[[Dominique Rose-Rosette]]  
 [[Emmanuel Gaillot]]  
 [[Etienne Spillemaeker]]  
-[[Julie Lorisson]]  
-[[Laure Garreau]]  
-[[Mathilde Maitre]]  
-[[Samuel Tournier]]  
+[Gilles Robit](http://github.com/zyll)  
+[[Victor Goya]]  
+
 
 # Possible ordre du jour
 
 Présentations / attentes / dernières découvertes / nouvelles questions  
-[[Back To The Basics]]! Variables, fonctions, listes, branchements conditionnels, boucles  
+[[Animer Des Sprites]]  
 Suggestions d'exercices pour la session suivante / débrief / clôture
 
 ----
 
 **Sessions précédentes :**  
+[[24 avril 2013]]  
 [[17 avril 2013]]  
 [[10 avril 2013]]  
 [[3 avril 2013]]  
