@@ -7,7 +7,6 @@
 [[Dominique Rose-Rosette]]  
 [[Emmanuel Gaillot]]  
 [[Etienne Spillemaeker]]  
-[Gilles Robit](http://github.com/zyll)  
 [[Victor Goya]]  
 
 
