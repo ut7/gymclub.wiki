@@ -1,24 +1,23 @@
-**Date** : [[15 mai 2013]]  
+**Date** : [[22 mai 2013]]  
 **Lieu** : [[Chez Ut7]]
 
 # Participants
 
-[[Clement Hussenot]]  
 [[Dominique Rose-Rosette]]  
 [[Emmanuel Gaillot]]  
 [[Etienne Spillemaeker]]  
-[[Victor Goya]]  
 
 
 # Possible ordre du jour
 
 Présentations / attentes / dernières découvertes / nouvelles questions  
-[[Animer Des Sprites]]  
+Un exercice parmi les envies du moment (Web workers ? [[Jeu De Nim]] ? Serveur de ping MineCraft ? Animation de sprites ? Autre chose encore ?)  
 Suggestions d'exercices pour la session suivante / débrief / clôture
 
 ----
 
 **Sessions précédentes :**  
+[[15 mai 2013]]  
 [[24 avril 2013]]  
 [[17 avril 2013]]  
 [[10 avril 2013]]  
