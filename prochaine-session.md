@@ -1,4 +1,4 @@
-**Date** : [[15 mai avril 2013]]  
+**Date** : [[15 mai 2013]]  
 **Lieu** : [[Chez Ut7]]
 
 # Participants
