@@ -1,11 +1,9 @@
-**Date** : [[22 mai 2013]]  
+**Date** : [[29 mai 2013]] ___(Attention ! Changement exceptionnel d'horaire ! 13h00-16h00)___  
 **Lieu** : [[Chez Ut7]]
 
 # Participants
 
-[[Dominique Rose-Rosette]]  
 [[Emmanuel Gaillot]]  
-[[Etienne Spillemaeker]]  
 
 
 # Possible ordre du jour
@@ -17,6 +15,7 @@ Suggestions d'exercices pour la session suivante / débrief / clôture
 ----
 
 **Sessions précédentes :**  
+[[22 mai 2013]]  
 [[15 mai 2013]]  
 [[24 avril 2013]]  
 [[17 avril 2013]]  
