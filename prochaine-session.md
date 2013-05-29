@@ -3,7 +3,11 @@
 
 # Participants
 
+[[Clement Hussenot]]  
+[[Dominique Rose-Rosette]]  
+[[Etienne Spillemaeker]]  
 [[Emmanuel Gaillot]]  
+[[Victor Goya]]  
 
 
 # Possible ordre du jour
