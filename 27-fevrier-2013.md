@@ -6,7 +6,6 @@
 [Gilles Robit](http://github.com/zyll)  
 [[Julien Boyer]]  
 [[Laurent Arnoud]]  
-[[Victor Goya]]  
 
 # Ce qu'on a fait
 
