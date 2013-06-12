@@ -7,9 +7,7 @@
 
 # Possible ordre du jour
 
-Présentations / attentes / dernières découvertes / nouvelles questions  
-Vivre avec du code legacy : exercice [[Guilded Rose]], en [Ruby](https://github.com/professor/GildedRose) ou en [JavaScript](https://github.com/guyroyse/gilded-rose-javascript) (ou en autre chose)  
-Suggestions d'exercices pour la session suivante / débrief / clôture
+?
 
 ----
 
