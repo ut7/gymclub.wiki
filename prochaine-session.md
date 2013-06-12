@@ -6,7 +6,7 @@
 [[Clément Hussenot]]  
 [[Dominique Rose-Rosette]]  
 [[Emmanuel Gaillot]]  
-[[Laurent Arnoud]]  
+[[Etienne Spillemaeker]]  
 [[Victor Goya]]  
 
 # Possible ordre du jour
