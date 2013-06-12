@@ -1,24 +1,22 @@
-**Date** : [[29 mai 2013]] ___(Attention ! Changement exceptionnel d'horaire ! 13h00-16h00)___  
+**Date** : [[12 juin 2013]]  
 **Lieu** : [[Chez Ut7]]
 
 # Participants
 
-[[Clement Hussenot]]  
-[[Dominique Rose-Rosette]]  
-[[Etienne Spillemaeker]]  
+[[Alban Peignier]]  
 [[Emmanuel Gaillot]]  
-[[Victor Goya]]  
 
 
 # Possible ordre du jour
 
 Présentations / attentes / dernières découvertes / nouvelles questions  
-Un exercice parmi les envies du moment (Web workers ? [[Jeu De Nim]] ? Serveur de ping MineCraft ? Animation de sprites ? Autre chose encore ?)  
+Vivre avec du code legacy : exercice [[Guilded Rose]], en [Ruby](https://github.com/professor/GildedRose) ou en [JavaScript](https://github.com/guyroyse/gilded-rose-javascript) (ou en autre chose)  
 Suggestions d'exercices pour la session suivante / débrief / clôture
 
 ----
 
 **Sessions précédentes :**  
+[[29 mai 2013]]  
 [[22 mai 2013]]  
 [[15 mai 2013]]  
 [[24 avril 2013]]  
