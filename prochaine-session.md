@@ -1,14 +1,9 @@
-**Date** : [[12 juin 2013]]  
+**Date** : [[19 juin 2013]]  
 **Lieu** : [[Chez Ut7]]
 
 # Participants
 
-[[Clément Hussenot]]  
-[[Dominique Rose-Rosette]]  
-[[Emmanuel Gaillot]]  
-[[Etienne Spillemaeker]]  
-[[Laurent Arnoud]]  
-[[Victor Goya]]  
+?
 
 # Possible ordre du jour
 
@@ -19,6 +14,7 @@ Suggestions d'exercices pour la session suivante / débrief / clôture
 ----
 
 **Sessions précédentes :**  
+[[12 juin 2013]]  
 [[29 mai 2013]]  
 [[22 mai 2013]]  
 [[15 mai 2013]]  
