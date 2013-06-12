@@ -3,9 +3,11 @@
 
 # Participants
 
-[[Alban Peignier]]  
+[[Clément Hussenot]]  
+[[Dominique Rose-Rosette]]  
 [[Emmanuel Gaillot]]  
-
+[[Laurent Arnoud]]  
+[[Victor Goya]]  
 
 # Possible ordre du jour
 
