@@ -3,11 +3,16 @@
 
 # Participants
 
-?
+[[Dominique Rose-Rosette]]  
+[[Emmanuel Gaillot]]  
+[[Laurent Arnoud]]  
+[[Victor Goya]]  
 
 # Possible ordre du jour
 
-?
+Présentations / attentes / dernières découvertes / nouvelles questions  
+Défis "même pas cap"  
+Bilan de la saison  
 
 ----
 
