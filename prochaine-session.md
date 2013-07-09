@@ -1,22 +1,28 @@
-**Date** : [[19 juin 2013]]  
+**Date** : [[9 juillet 2013]]  
 **Lieu** : [[Chez Ut7]]
 
 # Participants
 
-[[Dominique Rose-Rosette]]  
-[[Emmanuel Gaillot]]  
-[[Laurent Arnoud]]  
-[[Victor Goya]]  
+Benoît Corne  
+Benoît Desire  
+Emmanuel Gaillot  
+Florent Brossard  
+Guillaume Vilt  
+Jonathan Perret  
+Romain Hautefeuille  
+Vincent Vandemeulebrouck  
+Xavier Daragon  
 
 # Possible ordre du jour
 
-Présentations / attentes / dernières découvertes / nouvelles questions  
-Défis "même pas cap"  
-Bilan de la saison  
+Présentations / attentes / découvertes / questions  
+Implémentation du [[Jeu De La Vie]]  
+Bilan de la journée  
 
 ----
 
 **Sessions précédentes :**  
+[[19 juin 2013]]  
 [[12 juin 2013]]  
 [[29 mai 2013]]  
 [[22 mai 2013]]  
