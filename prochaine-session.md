@@ -1,17 +1,14 @@
-**Date** : [[9 juillet 2013]]  
+**Date** : [[19 juillet 2013]]  
 **Lieu** : [[Chez Ut7]]
 
 # Participants
 
-Benoît Corne  
-Benoît Desire  
-Emmanuel Gaillot  
-Florent Brossard  
-Guillaume Vilt  
-Jonathan Perret  
-Romain Hautefeuille  
-Vincent Vandemeulebrouck  
-Xavier Daragon  
+[[Alice Demarez]]  
+[[Bruno Thomas]]  
+[[Cyril Duez]]  
+[[Emmanuel Gaillot]]  
+[[Francois de Metz]]  
+
 
 # Possible ordre du jour
 
@@ -22,6 +19,7 @@ Bilan de la journée
 ----
 
 **Sessions précédentes :**  
+[[9 juillet 2013]]  
 [[19 juin 2013]]  
 [[12 juin 2013]]  
 [[29 mai 2013]]  
