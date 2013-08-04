@@ -10,4 +10,3 @@ Le contenu de ce wiki est créé par les participants du Gymclub. Il est distrib
 Voir aussi :
 * [[Objectifs Du Gymclub]]
 * [[Comment Ca Marche]]
-* [Je viens](http://doodle.com/vq8w3h8hsesywtna)
