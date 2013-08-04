@@ -1,5 +1,4 @@
-Bienvenue au gymclub !
-======================
+# Bienvenue au gymclub !
 
 Le Gymclub est un espace d'apprentissage et d'entraînement pour développeurs, animé par [/ut7](http://ut7.fr). Les participants peuvent s'inscrire à la [[Prochaine Session]] (au besoin, cf. [[Mettre A Jour Le Wiki]]).
 
