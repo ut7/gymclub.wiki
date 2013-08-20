@@ -1,6 +1,15 @@
 <div class="contenu-carnet">
-  <nav><a href="{{ wiki.base_path }}/Home.html">Le début du carnet</a></nav>
-  <h1 class="titre-page">{{ page.title }}</h1>
-  {{ page.content }}
+  <section>
+    <nav><a href="{{ wiki.base_path }}/Home.html">Le début du carnet</a></nav>
+    <h1 class="titre-page">{{ page.title }}</h1>
+    {{ page.content }}
+  </section>
+  <aside>
+    <div class="logo-noir-rouge"></div>
+  </aside>
 </div>
+
+<div class="pre-footer">
+</div>
+
 <script> document.title += " {{ page.title }}"; </script>
