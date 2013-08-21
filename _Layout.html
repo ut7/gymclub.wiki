@@ -13,4 +13,7 @@
   <%= haml :'partials/formulaire_inscription' %>
 </div>
 
-<script> document.title += " {{ page.title }}"; </script>
+<script>
+  document.title += " {{ page.title }}";
+  $(".absent").attr("href", "#");
+</script>
