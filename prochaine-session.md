@@ -1,24 +1,25 @@
-**Date** : [[19 juillet 2013]]  
+**Date** : [[19 novembre 2014]]  
 **Lieu** : [[Chez Ut7]]
 
 # Participants
 
-[[Alice Demarez]]  
-[[Bruno Thomas]]  
-[[Cyril Duez]]  
-[[Emmanuel Gaillot]]  
-[[Francois de Metz]]  
-
+[[Bruno Michel]]  
+[[Dominic Rose Rosette]]  
+[[Etienne Spillemaeker]]  
+[[Gilles Robit]]  
+[[Ludovic De Luna]]
+[[Maxim Benadon]]  
 
 # Possible ordre du jour
 
 Présentations / attentes / découvertes / questions  
-Implémentation du [[Jeu De La Vie]]  
+Relever le challenge [[Do Your Tests Enable Change]]
 Bilan de la journée  
 
 ----
 
 **Sessions précédentes :**  
+[[19 juillet 2013]]  
 [[9 juillet 2013]]  
 [[19 juin 2013]]  
 [[12 juin 2013]]  
