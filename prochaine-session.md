@@ -6,7 +6,7 @@
 # Participants
 
 [[Bruno Michel]]  
-[[Dominic Rose Rosette]]  
+[[Dominique Rose Rosette]]  
 [[Etienne Spillemaeker]]  
 [[Gilles Robit]]  
 [[Ludovic De Luna]]
