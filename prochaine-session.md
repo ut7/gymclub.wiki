@@ -13,7 +13,7 @@
 # Possible ordre du jour
 
 Présentations / attentes / découvertes / questions  
-Relever le challenge [[Do Your Tests Enable Change]]
+Relever le challenge [[Do Your Tests Enable Change]]  
 Bilan de la journée  
 
 ----
