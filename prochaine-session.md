@@ -1,6 +1,8 @@
 **Date** : [[19 novembre 2014]]  
 **Lieu** : [[Chez Ut7]]
 
+***Une nouvelle saison du Gym Club !***
+
 # Participants
 
 [[Bruno Michel]]  
