@@ -1,7 +1,5 @@
-**Date** : [[19 novembre 2014]]  
-**Lieu** : [[Chez Ut7]]
-
-***Une nouvelle saison du Gym Club !***
+**Date** : [[10 decembre 2014]]  
+**Lieu** : [[Chez Ut7]]  
 
 # Participants
 
@@ -9,18 +7,20 @@
 [[Dominique Rose Rosette]]  
 [[Etienne Spillemaeker]]  
 [[Gilles Robit]]  
-[[Ludovic De Luna]]
+[[Ludovic De Luna]]  
 [[Maxim Benadon]]  
+[[Paul-Xavier Ceccaldi]]  
 
 # Possible ordre du jour
 
 Présentations / attentes / découvertes / questions  
-Relever le challenge [[Do Your Tests Enable Change]]  
+Manipuler un [[Nuage De Points]]  
 Bilan de la journée  
 
 ----
 
 **Sessions précédentes :**  
+[[19 novembre 2014]]  
 [[19 juillet 2013]]  
 [[9 juillet 2013]]  
 [[19 juin 2013]]  

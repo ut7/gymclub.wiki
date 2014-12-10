@@ -12,5 +12,6 @@ Implémentation du [[Jeu De La Vie]]
 
 ----
 
+Session précédente le [[9 juillet 2013]] - Session suivante le [[19 novembre 2014]].  
 Voir aussi : [[Prochaine Session]]
 
