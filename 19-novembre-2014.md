@@ -13,4 +13,5 @@ Dans un premier temps, le groupe s'est réparti en trois binômes, et chacun de 
 
 ----
 
+Session précédente le [[19 juillet 2013]] - Session suivante le [[10 decembre 2014]].  
 Voir aussi : [[Prochaine Session]]

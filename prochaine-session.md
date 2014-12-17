@@ -1,4 +1,4 @@
-**Date** : [[10 decembre 2014]]  
+**Date** : [[17 decembre 2014]]  
 **Lieu** : [[Chez Ut7]]  
 
 # Participants
@@ -14,12 +14,13 @@
 # Possible ordre du jour
 
 Présentations / attentes / découvertes / questions  
-Manipuler un [[Nuage De Points]]  
+Incursions dans le _Property-Based Testing_  
 Bilan de la journée  
 
 ----
 
 **Sessions précédentes :**  
+[[10 decembre 2014]]  
 [[19 novembre 2014]]  
 [[19 juillet 2013]]  
 [[9 juillet 2013]]  
