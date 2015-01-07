@@ -1,4 +1,4 @@
-**Date** : [[17 decembre 2014]]  
+**Date** : [[7 janvier 2015]]  
 **Lieu** : [[Chez Ut7]]  
 
 # Participants
@@ -14,12 +14,15 @@
 # Possible ordre du jour
 
 Présentations / attentes / découvertes / questions  
-Incursions dans le _Property-Based Testing_  
+Au choix :
+- Programmer en Scheme
+- Résoudre le [[Probleme Du Sac A Dos]]
 Bilan de la journée  
 
 ----
 
 **Sessions précédentes :**  
+[[17 decembre 2014]]  
 [[10 decembre 2014]]  
 [[19 novembre 2014]]  
 [[19 juillet 2013]]  

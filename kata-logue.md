@@ -4,4 +4,6 @@
 [[Jeu De La Vie]]  
 [[Kata Monnaie]]  
 [[Kata Potter]]  
+[[Probleme Du Sac A Dos]]  
 [[Recherche Dichotomique]]  
+[[Trouver La Plus Longue Sous-Chaine]]  

@@ -1,4 +1,4 @@
-# Participants :
+## Participants :
 
 [[Bruno Michel]]  
 [[Dominique Rose Rosette]]  
