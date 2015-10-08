@@ -1,27 +1,18 @@
-**Date** : [[7 janvier 2015]]  
+**Date** : [[3 novembre 2015]]  
 **Lieu** : [[Chez Ut7]]  
 
 # Participants
 
-[[Bruno Michel]]  
-[[Dominique Rose Rosette]]  
-[[Etienne Spillemaeker]]  
-[[Gilles Robit]]  
-[[Ludovic De Luna]]  
-[[Maxim Benadon]]  
-[[Paul-Xavier Ceccaldi]]  
 
 # Possible ordre du jour
 
-Présentations / attentes / découvertes / questions  
-Au choix :
-- Programmer en Scheme
-- Résoudre le [[Probleme Du Sac A Dos]]
-Bilan de la journée  
 
 ----
 
 **Sessions précédentes :**  
+[[6 octobre 2015]]  
+[[14 janvier 2015]]  
+[[7 janvier 2015]]  
 [[17 decembre 2014]]  
 [[10 decembre 2014]]  
 [[19 novembre 2014]]  
