@@ -1,4 +1,4 @@
-**Date** : [[3 novembre 2015]]  
+**Date** : [[1er decembre 2015]]  
 **Lieu** : [[Chez Ut7]]  
 
 # Participants
@@ -10,6 +10,7 @@
 ----
 
 **Sessions précédentes :**  
+[[3 novembre 2015]]  
 [[6 octobre 2015]]  
 [[14 janvier 2015]]  
 [[7 janvier 2015]]  
