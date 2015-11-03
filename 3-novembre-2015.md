@@ -1,8 +1,8 @@
 ## Participants
 
-[[Christophe Robillard]] [[Emmanuel Gaillot]] [[Yannick Francois]]
-
-[]()
+[[Christophe Robillard]]  
+[[Emmanuel Gaillot]]  
+[[Yannick Francois]]
 
 ## Les dernières nouvelles
 
