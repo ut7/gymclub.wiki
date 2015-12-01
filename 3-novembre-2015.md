@@ -4,6 +4,8 @@
 [[Emmanuel Gaillot]]  
 [[Yannick Francois]]
 
+[]()
+
 ## Les dernières nouvelles
 
 - « J'avais envie de faire mon travail perso. »
