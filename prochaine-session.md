@@ -1,4 +1,4 @@
-**Date** : [2 Fevrier 2016]  
+**Date** : [1er mars 2016]  
 **Lieu** : [[Chez Ut7]]  
 
 # Participants
@@ -10,6 +10,7 @@
 ----
 
 **Sessions précédentes :**  
+[[2 fevrier 2016]]
 [[5 janvier 2016]]
 [[1er decembre 2015]]  
 [[3 novembre 2015]]  
