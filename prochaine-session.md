@@ -1,4 +1,4 @@
-**Date** : [1er mars 2016]  
+**Date** : [[8 mars 2016]]  
 **Lieu** : [[Chez Ut7]]  
 
 # Participants
