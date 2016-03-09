@@ -1,0 +1,3 @@
+Yannick est un développeur passioné par le logiciel libre et la culture libre en général. Impregné d'agilité, et plus précisement de l'eXtrem Programming...
+
+Pour en savoir plus vois le site d'[ut7](http://ut7.fr) et mon site perso [elsif.fr](http://elsif.fr). 
