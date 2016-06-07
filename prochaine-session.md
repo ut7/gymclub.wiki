@@ -1,4 +1,4 @@
-**Date** : [[7 juin 2016]]  
+**Date** : [[6 septembre 2016]]  
 **Lieu** : [[Chez Ut7]]  
 
 # Participants
@@ -10,6 +10,7 @@
 ----
 
 **Sessions précédentes :**  
+[[7 juin 2016]]  
 [[3 mai 2016]]  
 [[5 avril 2016]]  
 [[8 mars 2016]]  
