@@ -1,4 +1,4 @@
-**Date** : [[8 novembre 2016]]  
+**Date** : [[6 decembre 2016]]  
 **Lieu** : [[Chez Ut7]]  
 
 # Participants
@@ -10,6 +10,7 @@
 ----
 
 **Sessions précédentes :**  
+[[8 novembre 2016]]
 [[4 octobre 2016]]  
 [[6 septembre 2016]]  
 [[7 juin 2016]]  
