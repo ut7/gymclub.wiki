@@ -1,10 +1,8 @@
-**Date** : [[3 janvier 2017]]  
+**Date** : [[31 janvier 2017]]  
 **Lieu** : [[Chez Ut7]]  
 
 # Participants
-[[Christophe Robillard]]
 [[Emmanuel Gaillot]]
-[[Francois De Metz]]
 
 
 # Possible ordre du jour
@@ -13,8 +11,9 @@
 ----
 
 **Sessions précédentes :**  
+[[3 janvier 2017]]  
 [[6 decembre 2016]]  
-[[8 novembre 2016]]
+[[8 novembre 2016]]  
 [[4 octobre 2016]]  
 [[6 septembre 2016]]  
 [[7 juin 2016]]  
