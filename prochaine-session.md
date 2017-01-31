@@ -1,4 +1,4 @@
-**Date** : [[31 janvier 2017]]  
+**Date** : [[28 fevrier 2017]]  
 **Lieu** : [[Chez Ut7]]  
 
 # Participants
@@ -11,6 +11,7 @@
 ----
 
 **Sessions précédentes :**  
+[[31 janvier 2017]]  
 [[3 janvier 2017]]  
 [[6 decembre 2016]]  
 [[8 novembre 2016]]  
