@@ -1,4 +1,4 @@
-**Date** : [[28 fevrier 2017]]  
+**Date** : [[25 avril 2017]]  
 **Lieu** : [[Chez Ut7]]  
 
 # Participants
