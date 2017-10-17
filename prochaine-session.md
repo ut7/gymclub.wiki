@@ -1,4 +1,4 @@
-**Date** : [[17 octobre 2017]]  
+**Date** : [[14 novembre 2017]]  
 **Lieu** : [[Chez Ut7]]  
 
 # Participants
@@ -11,6 +11,7 @@
 ----
 
 **Sessions précédentes :**  
+[[17 octobre 2017]]  
 [[19 septembre 2017]]  
 [[20 juin 2017]]  
 [[23 mai 2017]]  
