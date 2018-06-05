@@ -1,4 +1,4 @@
-**Date** : [[5 juin 2018]]  
+**Date** : [[4 septembre 2018]]  
 **Lieu** : [[Chez Ut7]]  
 
 # Participants
@@ -11,6 +11,7 @@
 ----
 
 **Sessions précédentes :**  
+[[5 juin 2018]]  
 [[15 mai 2018]]  
 [[10 avril 2018]]  
 [[6 mars 2018]]  
