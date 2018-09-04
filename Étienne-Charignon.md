@@ -1,0 +1,1 @@
+Étienne travaille [[Chez Ut7]], dont il est l'un des associés. 
