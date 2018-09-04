@@ -1,8 +1,8 @@
-**Date** : [[4 septembre 2018]]  
+**Date** : [[2 octobre 2018]]  
 **Lieu** : [[Chez Ut7]]  
 
 # Participants
-[[Étienne Charignon]]
+[[Emmanuel Gaillot]]
 
 
 # Possible ordre du jour
@@ -11,6 +11,7 @@
 ----
 
 **Sessions précédentes :**  
+[[4 septembre 2018]]  
 [[5 juin 2018]]  
 [[15 mai 2018]]  
 [[10 avril 2018]]  
