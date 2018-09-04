@@ -5,13 +5,16 @@
 - [[Clement Morisset]]
 
 
-## Les nouvelles depuis la dernière fois
+## Les nouvelles depuis la dernière fois (le 5 juin)
 
-
+* C'était les vacances !
+* Clément : exploration de ember.js, finalisation de [see_double](https://github.com/morissetcl/see_double)
+* Rémy : expérimenté go-lang, formations AWS lambda (server less) (pas de ruby :-/), création d'entreprise, fouille les vidéo e-learning de AWS lambda.
 
 ## Les envies du jour
 
-
+* faire du go-lang
+* ruby-gnome2 ?
 
 ## Ce qui s'est passé
 
