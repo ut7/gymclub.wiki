@@ -18,11 +18,18 @@
 
 ## Ce qui s'est passé
 
-
+* on a commencé le kata roman-calculator http://codingdojo.org/kata/RomanCalculator/ en go-lang
+* TDD en go-lang avec github.com/stretchr/testify/assert
+* On a parlé pointer *beaucoup* et Rémy a adoré
+* On a utiliser un pointer dans notre kata
+* On a utilisé tour of go : https://tour.golang.org/welcome/1
 
 ## Ce qu'on retient de la session
 
-
+* Rémy et Clément retienent l'intérêt et l'utilisation des pointeurs.
 
 ## D'ici la prochaine fois, on voudrait / pourrait…
 
+* Rémy : faire une fonction AWS lambda en go, qui cherche une donnée sur une api et la renvoie vers un front JS
+* Clément : explorer ruby-gnome2 et faire un petit convertisseur de devise. ou plutôt RubyCocoa puisque je suis sur mac https://en.wikipedia.org/wiki/RubyCocoa
+* Rémy : aller à un meetup go-lang.
