@@ -2,7 +2,7 @@
 **Lieu** : [[Chez Ut7]]  
 
 # Participants
-[[Emmanuel Gaillot]]
+[[Étienne Charignon]]
 
 
 # Possible ordre du jour
