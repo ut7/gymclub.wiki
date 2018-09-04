@@ -13,7 +13,7 @@
 
 ## Les envies du jour
 
-* faire du go-lang
+* faire du go-lang, comprendre les pointeurs
 * ruby-gnome2 ?
 
 ## Ce qui s'est passé
