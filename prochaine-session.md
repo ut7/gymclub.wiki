@@ -1,4 +1,4 @@
-**Date** : [[2 octobre 2018]]  
+**Date** : [[30 octobre 2018]]  
 **Lieu** : [[Chez Ut7]]  
 
 # Participants
@@ -11,6 +11,7 @@
 ----
 
 **Sessions précédentes :**  
+[[2 octobre 2018]]  
 [[4 septembre 2018]]  
 [[5 juin 2018]]  
 [[15 mai 2018]]  
